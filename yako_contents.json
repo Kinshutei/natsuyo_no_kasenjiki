@@ -1,5 +1,19 @@
 [
   {
+    "video_id": "-hXFZM69iQk",
+    "title": "【#歌枠￤#KARAOKE 】久しぶり。【#新人Vtuber #vsinger #夜は紺色】",
+    "published_at": "2026-11-24T11:28:21Z",
+    "duration_sec": 0,
+    "type": "LiveArchive"
+  },
+  {
+    "video_id": "fgvFjJXlNA4",
+    "title": "【#色づく夜の歌枠リレー 】染めるよ。【#新人Vtuber #vsinger #夜は紺色】",
+    "published_at": "2026-11-24T05:35:18Z",
+    "duration_sec": 0,
+    "type": "LiveArchive"
+  },
+  {
     "video_id": "KHd-MreJiQY",
     "title": "【#同時視聴 】最後に見届けよう。【#新人Vtuber #vsinger #夜は紺色】",
     "published_at": "2026-11-18T11:59:59Z",
@@ -68,19 +82,5 @@
     "published_at": "2026-10-11T11:00:06Z",
     "duration_sec": 220,
     "type": "Movie"
-  },
-  {
-    "video_id": "5Q7vi_bb8tc",
-    "title": "【#歌枠￤#KARAOKE 】一曲入魂。【#新人Vtuber #vsinger #夜は紺色】",
-    "published_at": "2026-10-07T09:59:07Z",
-    "duration_sec": 15061,
-    "type": "LiveArchive"
-  },
-  {
-    "video_id": "jVqv7kCTN-4",
-    "title": "【#歌枠￤#KARAOKE 】ごきげんよう。【#新人Vtuber #vsinger #夜は紺色】",
-    "published_at": "2026-10-03T09:57:07Z",
-    "duration_sec": 15073,
-    "type": "LiveArchive"
   }
 ]
