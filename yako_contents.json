@@ -1,5 +1,12 @@
 [
   {
+    "video_id": "N3LB1DfBH8M",
+    "title": "【#歌枠￤#KARAOKE 】こんばんは、夜です。【#新人Vtuber #vsinger #夜は紺色】",
+    "published_at": "2026-12-02T10:58:52Z",
+    "duration_sec": 0,
+    "type": "LiveArchive"
+  },
+  {
     "video_id": "fgvFjJXlNA4",
     "title": "【#色づく夜の歌枠リレー 】染めるよ。【#新人Vtuber #vsinger #夜は紺色】",
     "published_at": "2026-11-28T10:58:57Z",
@@ -75,12 +82,5 @@
     "published_at": "2026-10-14T09:58:54Z",
     "duration_sec": 14713,
     "type": "LiveArchive"
-  },
-  {
-    "video_id": "LuDSY0dIC78",
-    "title": "道しるべのまま - しゅーりん feat.夜紺火花【MV】",
-    "published_at": "2026-10-11T11:00:06Z",
-    "duration_sec": 220,
-    "type": "Movie"
   }
 ]
